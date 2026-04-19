@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Salma | Salma's Archive</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        .main-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .contact-card {
+            background: var(--white);
+            max-width: 500px;
+            width: 100%;
+            padding: 50px 40px;
+            border-radius: 40px;
+            text-align: center;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 15px 15px 0px var(--ribbon-pink);
+        }
+
+        .contact-card h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: var(--dark-pink);
+            margin-bottom: 10px;
+        }
+
+        .contact-card p {
+            margin-bottom: 30px;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        /* SOCIAL MEDIA WRAPPER */
+        .social-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .social-box {
+            display: flex;
+            align-items: center;
+            padding: 15px 25px;
+            background: #fff9fa;
+            border-radius: 20px;
+            text-decoration: none;
+            color: var(--text-brown);
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .social-box i {
+            font-size: 1.8rem;
+            color: var(--dark-pink);
+            margin-right: 20px;
+            width: 30px;
+        }
+
+        .social-box .info {
+            text-align: left;
+        }
+
+        .social-box .platform {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--ribbon-pink);
+            font-weight: bold;
+        }
+
+        .social-box .username {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .social-box:hover {
+            transform: scale(1.03);
+            border-color: var(--ribbon-pink);
+            background: var(--white);
+            box-shadow: 0 5px 15px rgba(255, 183, 197, 0.3);
+        }
+
+        .social-box:hover .username {
+            color: var(--dark-pink);
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            color: var(--dark-pink);
+        }
+
+        .btn-home {
+            margin-top: 25px;
+            display: inline-block;
+            text-decoration: none;
+            color: var(--ribbon-pink);
+            font-size: 0.9rem;
+            font-weight: bold;
+            border-bottom: 1px solid var(--ribbon-pink);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="contact-card">
+            <h1>Sapa Salma ୨୧</h1>
+            <p>Hatur nuhun pisan tos mampir! Upami badé silaturahmi atanapi naroskeun perkawis materi, mangga kontak sim kuring di dieu:</p>
+
+            <div class="social-container">
+                <a href="https://instagram.com/strawberriessal" class="social-box">
+                    <i class="fa-brands fa-instagram"></i>
+                    <div class="info">
+                        <span class="platform">Instagram</span>
+                        <span class="username">@strawberriessal</span>
+                    </div>
+                </a>
+
+                <a href="https://tiktok.com/@thelovesal" class="social-box">
+                    <i class="fa-brands fa-tiktok"></i>
+                    <div class="info">
+                        <span class="platform">TikTok</span>
+                        <span class="username">@thelovesal</span>
+                    </div>
+                </a>
+
+                <a href="mailto:falishaamira@gmail.com" class="social-box">
+                    <i class="fa-regular fa-envelope"></i>
+                    <div class="info">
+                        <span class="platform">Email</span>
+                        <span class="username">falishaamira@gmail.com</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="footer-note">
+                Hatur nuhun tos sumping! ✨
+            </div>
+            
+            <a href="index.html" class="btn-home">Mulang deui ka Beranda</a>
+        </div>
+    </div>
+
+</body>
+</html>

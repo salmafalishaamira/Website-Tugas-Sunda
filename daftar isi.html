@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daptar Eusi Materi | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --cream-puff: #fff5f6;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER (Sami sareng Index & Jatidiri) */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--dark-pink);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-brown);
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--dark-pink);
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .title-section h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--dark-pink);
+            margin-bottom: 10px;
+        }
+
+        .title-section p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #a8767e;
+            margin-bottom: 40px;
+        }
+
+        /* Grid Materi */
+        .materi-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .materi-card {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 40px;
+            border: 2px solid var(--ribbon-pink);
+            box-shadow: 10px 10px 0px var(--ribbon-pink);
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .materi-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .materi-card h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--dark-pink);
+            margin-top: 0;
+            border-bottom: 2px dotted var(--soft-pink);
+            padding-bottom: 10px;
+        }
+
+        .list-materi {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .list-materi li {
+            margin-bottom: 15px;
+            background: var(--cream-puff);
+            padding: 15px 20px;
+            border-radius: 15px;
+            border-left: 5px solid var(--ribbon-pink);
+            transition: 0.2s;
+        }
+
+        .list-materi li:hover {
+            background: var(--ribbon-pink);
+        }
+
+        .list-materi li a {
+            text-decoration: none;
+            color: var(--text-brown);
+            font-weight: 500;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .list-materi li:hover a {
+            color: white;
+        }
+
+        .ribbon-tag {
+            font-size: 0.8rem;
+            background: var(--white);
+            color: var(--dark-pink);
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        /* FOOTER (Sami sareng Index) */
+        footer {
+            text-align: center;
+            padding: 60px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            color: var(--dark-pink);
+        }
+
+        @media (max-width: 768px) {
+            .materi-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="title-section">
+            <h1>Daptar Eusi Materi</h1>
+            <p>୨୧ Kumpulan matéri basa Sunda kelas sabelas tur sapuluh ୨୧</p>
+        </div>
+
+        <div class="materi-grid">
+            <div class="materi-card">
+                <h2>Kelas Sapuluh (X)</h2>
+                <ul class="list-materi">
+                    <li>
+                        <a href="babad.html"><span>Babad</span> <span class="ribbon-tag">Materi 1</span></a>
+                    </li>
+                    <li>
+                        <a href="aksara sunda.html"><span>Aksara Sunda</span> <span class="ribbon-tag">Materi 2</span></a>
+                    </li>
+                    <li>
+                        <a href="biantara.html"><span>Biantara</span> <span class="ribbon-tag">Materi 3</span></a>
+                    </li>
+                    <li>
+                        <a href="kawih.html"><span>Kawih</span> <span class="ribbon-tag">Materi 4</span></a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="materi-card">
+                <h2>Kelas Sabelas (XI)</h2>
+                <ul class="list-materi">
+                    <li>
+                        <a href="carpon.html"><span>Carita Pondok (Carpon)</span> <span class="ribbon-tag">Materi 1</span></a>
+                    </li>
+                    <li>
+                        <a href="biografi.html"><span>Biografi</span> <span class="ribbon-tag">Materi 2</span></a>
+                    </li>
+                    <li>
+                        <a href="warta.html"><span>Warta</span> <span class="ribbon-tag">Materi 2</span></a>
+                    </li>
+                </ul>
+                <div style="margin-top: 30px; font-size: 3rem; color: var(--soft-pink);">୨୧</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

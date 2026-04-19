@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Carita Pondok | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --lace: #fdf2f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 50px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--dark-pink); margin: 0; }
+
+        /* TYPOGRAPHY & CONTENT */
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.5rem;
+            margin-top: 40px;
+            border-left: 5px solid var(--ribbon-pink);
+            padding-left: 15px;
+        }
+
+        .materi-body p, .materi-body li {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        .highlight-card {
+            background: var(--lace);
+            padding: 30px;
+            border-radius: 25px;
+            margin: 25px 0;
+            border: 1px solid var(--ribbon-pink);
+        }
+
+        .grid-unsur {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .unsur-item {
+            background: #fffafa;
+            padding: 20px;
+            border-radius: 15px;
+            border-bottom: 3px solid var(--ribbon-pink);
+        }
+
+        .unsur-item b { color: var(--dark-pink); font-size: 1.2rem; display: block; margin-bottom: 5px; }
+
+        /* BOX CONTO CARPON */
+        .conto-carpon {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            font-family: 'Playfair Display', serif;
+            border: 1px double var(--ribbon-pink);
+            line-height: 2;
+            margin-top: 30px;
+            box-shadow: inset 0 0 20px var(--lace);
+        }
+        .conto-carpon h3 { font-family: 'Dancing Script'; font-size: 2.2rem; color: var(--dark-pink); text-align: center; }
+
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem; transition: 0.3s;
+        }
+        .btn-back:hover { background: var(--dark-pink); transform: scale(1.05); }
+
+        @media (max-width: 768px) { .grid-unsur { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Materi Carita Pondok</h1>
+                <p>Ngaguar Dunya Sastra Sunda Modern</p>
+            </div>
+
+            <div class="materi-body">
+                <h2>A. Wangenan Carpon</h2>
+                <p>
+                    <b>Carita Pondok</b> atawa disingget jadi <b>Carpon</b>, nyaéta karya sastra wangun prosa modern anu eusina nyaritakeun lalakon kahirupan manusa anu relatif singget. Carpon disebut "pondok" sabab ilaharna bisa bérés dibaca dina sakali diuk (<i>one sitting reading</i>). Dina carpon, konflik anu dicaritakeun biasana ngan hiji sarta museur kana hiji tokoh utama.
+                </p>
+
+                <div class="highlight-card">
+                    <b>Ciri-ciri Utama Carpon:</b>
+                    <ul>
+                        <li>Wanguna singget, biasana antara 5 dugi ka 10 kaca.</li>
+                        <li>Palakuna teu loba (terbatas).</li>
+                        <li>Alurna basajan (henteu rcomplicated siga novel).</li>
+                        <li>Miboga sipat fiktif tapi asup akal.</li>
+                    </ul>
+                </div>
+
+                <h2>B. Unsur-Unsur Intrinsik Carpon</h2>
+                <p>Sangkan hiji carpon téh sampurna, kudu miboga unsur-unsur di handap ieu:</p>
+                
+                <div class="grid-unsur">
+                    <div class="unsur-item">
+                        <b>1. Téma</b>
+                        Gagasan utama atawa ide poko anu jadi dadasar carita.
+                    </div>
+                    <div class="unsur-item">
+                        <b>2. Galur (Alur)</b>
+                        Runtuyan kajadian dina carita (Maju, Mundur, atawa Campuran).
+                    </div>
+                    <div class="unsur-item">
+                        <b>3. Palaku (Tokoh)</b>
+                        Jalma-jalma anu ngalalakon dina carita sarta karakterna (Penokohan).
+                    </div>
+                    <div class="unsur-item">
+                        <b>4. Latar (Setting)</b>
+                        Katerangan ngeunaan tempat, waktu, jeung suasana kajadian.
+                    </div>
+                    <div class="unsur-item">
+                        <b>5. Puseur Sawangan</b>
+                        Cara pangarang nempatkeun dirina dina carita (Sudut Pandang).
+                    </div>
+                    <div class="unsur-item">
+                        <b>6. Amanat</b>
+                        Pesen moral anu hayang ditepikeun ku pangarang ka nu maca.
+                    </div>
+                </div>
+
+                <h2>C. Sajarah Carpon Sunda</h2>
+                <p>
+                    Carita pondok asup kana sastra Sunda téh pangaruh tina sastra Barat. Carpon Sunda munggaran (pertama) judulna nyaéta <i>"Dogdog Pangréwog"</i> karya <b>G.S.</b> anu terbit taun 1930. Ieu nandaan yén sastra Sunda téh dinamis tur nuturkeun kamekaran jaman.
+                </p>
+
+                <div class="conto-carpon">
+                    <h3>Sempalan Carpon: "Indung"</h3>
+                    <p>
+                        "...Lalangsé kamar muka lalaunan. Cahaya panonpoé nu asup tina sela-sela jandéla nenggang kana raray Indung nu nuju kuleum. Socana nu tos katingal aya karsétan téh nembongkeun kacapé nu taya hinggana. <br><br>
+                        'Mah, hapunten abdi...' ceuk kuring dina jero haté. Kuring inget tadi énjing tos ngabantah kana piwurukna. Indung mah tara bendu, tapi katingal tina sorot socana yén anjeunna téh sedih. Kasabaranana siga sagara, jembar pisan pikeun narima sagala kasalahan kuring..."
+                    </p>
+                    <p style="text-align: right; font-size: 0.9rem; font-style: italic;">— Analisa: Téma Kasabaran Indung</p>
+                </div>
+
+                <h2>D. Béda Carpon jeung Dongéng</h2>
+                <p>Sering pisan urang pahili antara carpon jeung dongéng. Ieu bédana:</p>
+                <table style="width: 100%; border-collapse: collapse; margin-top: 20px; background: white;">
+                    <tr style="background: var(--ribbon-pink); color: white;">
+                        <th style="padding: 15px; border: 1px solid var(--soft-pink);">Aspek</th>
+                        <th style="padding: 15px; border: 1px solid var(--soft-pink);">Carpon</th>
+                        <th style="padding: 15px; border: 1px solid var(--soft-pink);">Dongéng</th>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Eusi</td>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Realistis (Asup akal)</td>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Pamohalan (Teu asup akal)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Pangarang</td>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Jelas saha nu ngarangna</td>
+                        <td style="padding: 15px; border: 1px solid var(--lace);">Anonim (Teu kanyahoan)</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

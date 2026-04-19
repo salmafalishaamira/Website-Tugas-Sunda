@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Aksara Sunda | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 40px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: var(--dark-pink); margin: 0; }
+
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.2rem;
+            margin-top: 30px;
+            border-bottom: 2px dotted var(--soft-pink);
+            display: inline-block;
+        }
+
+        /* AKSARA GRID STYLE */
+        .aksara-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 15px;
+            margin: 20px 0 40px;
+        }
+
+        .aksara-card {
+            background: #fff9fa;
+            border: 1.5px solid var(--ribbon-pink);
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .aksara-card:hover {
+            background: var(--ribbon-pink);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .aksara-char {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: var(--dark-pink);
+        }
+
+        .aksara-card:hover .aksara-char { color: white; }
+
+        .aksara-latin {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* FOOTER */
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.2rem; transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Aksara Sunda</h1>
+                <p>Diajar Nulis tur Maca Aksara Karuhun</p>
+            </div>
+
+            <div class="materi-body">
+                <p><b>Aksara Sunda Baku</b> nyaéta sistem aksara anu dipaké ku masarakat Sunda. Aya opat bagian utama anu kudu dipikaharti, nyaéta Aksara Swara, Aksara Ngalagena, Rarangken, tur Angka.</p>
+
+                <h2>1. Aksara Swara (Vokal)</h2>
+                <p>Aksara vokal anu nangtung sorangan.</p>
+                <div class="aksara-section">
+                    <div class="aksara-card"><span class="aksara-char">ᮃ</span><span class="aksara-latin">A</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮄ</span><span class="aksara-latin">I</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮅ</span><span class="aksara-latin">U</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮆ</span><span class="aksara-latin">É</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮇ</span><span class="aksara-latin">O</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮈ</span><span class="aksara-latin">E</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮉ</span><span class="aksara-latin">EU</span></div>
+                </div>
+
+                <h2>2. Aksara Ngalagena (Konsonan)</h2>
+                <p>Aksara konsonan anu dituluykeun ku sora vokal /a/.</p>
+                <div class="aksara-section">
+                    <div class="aksara-card"><span class="aksara-char">ᮊ</span><span class="aksara-latin">KA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮌ</span><span class="aksara-latin">GA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮍ</span><span class="aksara-latin">NGA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮎ</span><span class="aksara-latin">CA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮏ</span><span class="aksara-latin">JA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮑ</span><span class="aksara-latin">NYA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮒ</span><span class="aksara-latin">TA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮓ</span><span class="aksara-latin">DA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮔ</span><span class="aksara-latin">NA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮕ</span><span class="aksara-latin">PA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮘ</span><span class="aksara-latin">BA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮙ</span><span class="aksara-latin">MA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮚ</span><span class="aksara-latin">YA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮛ</span><span class="aksara-latin">RA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮜ</span><span class="aksara-latin">LA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮝ</span><span class="aksara-latin">WA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮞ</span><span class="aksara-latin">SA</span></div>
+                    <div class="aksara-card"><span class="aksara-char">ᮠ</span><span class="aksara-latin">HA</span></div>
+                </div>
+
+                <h2>3. Rarangken (Vokalisasi)</h2>
+                <p>Tanda pikeun ngarobah, nambahan, atawa ngaleungitkeun sora vokal dina Aksara Ngalagena.</p>
+                <div style="background: var(--soft-pink); padding: 20px; border-radius: 20px; font-size: 1rem;">
+                    <ul>
+                        <li><b>Panghulu (i):</b> perenahna di luhur. Conto: ᮊᮤ (Ki)</li>
+                        <li><b>Pamepet (e):</b> perenahna di luhur. Conto: ᮊᮨ (Ke)</li>
+                        <li><b>Paneuleung (eu):</b> perenahna di luhur. Conto: ᮊᮩ (Keu)</li>
+                        <li><b>Panglayar (h):</b> panambah sora di luhur. Conto: ᮊᮀ (Kang)</li>
+                        <li><b>Panyuku (u):</b> perenahna di handap. Conto: ᮊᮥ (Ku)</li>
+                        <li><b>Panélé (é):</b> perenahna di hareup. Conto: ᮦᮊ (Ké)</li>
+                        <li><b>Panolong (o):</b> perenahna di tukang. Conto: ᮊᮧ (Ko)</li>
+                        <li><b>Pamaéh:</b> pikeun ngaleungitkeun sora vokal. Conto: ᮊ᮪ (K)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

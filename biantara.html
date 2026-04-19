@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Biantara | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --lace: #fdf2f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 50px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--dark-pink); margin: 0; }
+        
+        /* VIDEO YOUTUBE SECTION */
+        .video-wrapper {
+            background: var(--lace);
+            padding: 20px;
+            border-radius: 25px;
+            margin: 40px 0;
+            border: 1px solid var(--ribbon-pink);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .iframe-container {
+            position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px;
+        }
+        .iframe-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        /* TYPOGRAPHY */
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.5rem;
+            margin-top: 40px;
+            border-left: 5px solid var(--ribbon-pink);
+            padding-left: 15px;
+        }
+
+        .materi-body p, .materi-body li {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        .highlight-box {
+            background: var(--lace);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border: 1px dashed var(--dark-pink);
+        }
+
+        /* CONTO NASKAH BIANTARA */
+        .conto-naskah {
+            background: #fffafa;
+            padding: 35px;
+            border-radius: 20px;
+            font-family: 'Playfair Display', serif;
+            border: 1px solid var(--ribbon-pink);
+            line-height: 2;
+            margin-top: 30px;
+        }
+        .conto-naskah h3 { font-family: 'Dancing Script'; font-size: 2rem; color: var(--dark-pink); text-align: center; margin-bottom: 20px; }
+
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem; transition: 0.3s;
+        }
+        .btn-back:hover { background: var(--dark-pink); transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Materi Biantara</h1>
+                <p>Seni Nyarita di Hareupun Balaréa</p>
+            </div>
+
+            <div class="video-wrapper">
+                <div class="iframe-container">
+                    <iframe 
+                        src="https://www.youtube-nocookie.com/embed/3sfLimWAZpo" 
+                        title="Biantara Ngamumule Budaya Sunda - Salma Falisha Amira" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="text-align: center; font-family: 'Dancing Script'; font-size: 1.3rem; color: var(--dark-pink); margin-top: 15px;">
+                    🎀 Vidéo Biantara ku Salma Falisha Amira 🎀
+                </p>
+            </div>
+
+            <div class="materi-body">
+                <h2>A. Wangenan Biantara</h2>
+                <p>
+                    <b>Biantara</b> téh nyaéta kagiatan nyarita di hareupun balaréa (umum) pikeun nepikeun hiji maksud, ideu, atawa informasi anu dianggap penting. Dina basa Indonésia mah biantara téh disebutna <i>pidato</i>. Tujuanana nyaéta sangkan anu ngadéngékeun (pamiarsa) panasaran, yakin, atawa kageuing ku naon anu ditepikeun.
+                </p>
+
+                <div class="highlight-box">
+                    <b>Sipat Biantara:</b> Biantara anu hadé téh nyaéta anu bisa méré pangaruh positif, bahasana sopan (merenah), sarta ditepikeun kalayan tumaninah (tenang).
+                </div>
+
+                <h2>B. Struktur Biantara</h2>
+                <p>Sangkan biantara téh sistematis, kudu ngagunakeun struktur anu bener:</p>
+                <ol>
+                    <li><b>Bubuka:</b> Ngawengku salam pamuka, muji syukur ka Gusti, sarta solawat ka Nabi.</li>
+                    <li><b>Eusi:</b> Bagian utama anu nepikeun inti tina maksud biantara.</li>
+                    <li><b>Panutup:</b> Ngawengku kacindekan, ménta dihampura bisi aya kasalahan, sarta salam panutup.</li>
+                </ol>
+
+                <h2>C. Padika Biantara (Teknik)</h2>
+                <p>Aya sawatara hal anu kudu diperhatikeun nalika biantara (TAMAN):</p>
+                <ul>
+                    <li><b>Tatag:</b> Nyaritana lancar, teu loba ngarandeg.</li>
+                    <li><b>Aktualitas:</b> Téma anu ditepikeun kudu luyu jeung kaayaan ayeuna.</li>
+                    <li><b>Munel:</b> Eusina loba mangpaatna.</li>
+                    <li><b>Alus Basana:</b> Ngagunakeun undak-usuk basa anu merenah.</li>
+                    <li><b>Ngandung Wirahma:</b> Sorana kudu ditaék-turunkeun (intonasi) sangkan teu bosen.</li>
+                </ul>
+
+                <div class="conto-naskah">
+                    <h3>Sempalan Naskah Biantara</h3>
+                    <p style="font-style: italic; text-align: center; margin-bottom: 20px;">
+                        "Ngamumulé Basa Sunda di Sakola"
+                    </p>
+                    <p>
+                        "Langkung ti payun, hayu urang sanggakeun puji sinareng syukur ka Hadirat Allah SWT. Teu hilap, solawat miwah salam mugia salamina ngocor ka jungjunan urang sadaya, Nabi Muhammad SAW.<br><br>
+                        Hadirin anu ku sim kuring dipihormat, dina danget ieu sim kuring badé ngadugikeun perkawis pentingna ngagunakeun basa Sunda di lingkungan sakola. Basa Sunda téh jati diri urang salaku urang Jawa Barat. Upami lain ku urang, badé ku saha deui basa Sunda téh dimumulé?..."
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

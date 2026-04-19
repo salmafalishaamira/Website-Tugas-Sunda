@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Kawih | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --lace: #fdf2f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 50px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--dark-pink); margin: 0; }
+        
+        /* DUA VIDEO YOUTUBE SECTION */
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .video-wrapper {
+            background: var(--lace);
+            padding: 15px;
+            border-radius: 25px;
+            border: 1px solid var(--ribbon-pink);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .iframe-container {
+            position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px;
+        }
+
+        .iframe-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        .video-caption {
+            text-align: center;
+            font-family: 'Dancing Script';
+            font-size: 1.2rem;
+            color: var(--dark-pink);
+            margin-top: 10px;
+        }
+
+        /* TYPOGRAPHY */
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.5rem;
+            margin-top: 40px;
+            border-bottom: 2px dotted var(--soft-pink);
+            display: inline-block;
+        }
+
+        .materi-body p, .materi-body li {
+            line-height: 1.9;
+            font-size: 1.15rem;
+        }
+
+        .highlight-box {
+            background: var(--lace);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border-left: 5px solid var(--dark-pink);
+        }
+
+        /* CONTO LIRIK KAWIH */
+        .lirik-box {
+            background: #fffafa;
+            padding: 35px;
+            border-radius: 20px;
+            font-family: 'Playfair Display', serif;
+            border: 1px solid var(--ribbon-pink);
+            line-height: 1.8;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .lirik-box h3 { font-family: 'Dancing Script'; font-size: 2rem; color: var(--dark-pink); margin-bottom: 15px; }
+
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem; transition: 0.3s;
+        }
+        .btn-back:hover { background: var(--dark-pink); transform: scale(1.05); }
+
+        @media (max-width: 768px) {
+            .video-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Materi Kawih</h1>
+                <p>Rakitan Basa nu Dihaleuangkeun</p>
+            </div>
+
+            <div class="video-wrapper">
+                <div class="iframe-container">
+                    <iframe 
+                        src="https://www.youtube-nocookie.com/embed/HyNzZ5zo1aw" 
+                        title="Biantara Ngamumule Budaya Sunda - Salma Falisha Amira" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="text-align: center; font-family: 'Dancing Script'; font-size: 1.3rem; color: var(--dark-pink); margin-top: 15px;">
+                    🎀 Vidéo Kawih nu Salma Falisha Amira 🎀
+                </p>
+            </div>
+            </div>
+
+            <div class="materi-body">
+                <h2>A. Naon ari Kawih?</h2>
+                <p>
+                    <b>Kawih</b> nyaéta rakitan basa anu ditulis ku para pujangga (pangarang) sarta miboga wirahma (irama) anu kauger ku birama. Kawih béda jeung Tembang. Ari kawih mah disebutna <i>sastra lagu</i> anu teu kauger ku aturan pupuh (guru wilangan jeung guru lagu), janten leuwih bébas siga lagu modern ayeuna.
+                </p>
+
+                <div class="highlight-box">
+                    <b>Unsur-unsur Kawih:</b><br>
+                    1. <b>Téma:</b> Inti pikiran nu aya dina kawih.<br>
+                    2. <b>Nada:</b> Sikep pangarang ka nu maca/ngadéngékeun.<br>
+                    3. <b>Rasa:</b> Gambaran rarasaan pangarang.<br>
+                    4. <b>Amanat:</b> Pesen nu hayang ditepikeun.
+                </div>
+
+                <h2>B. Béda Kawih, Kakawihan, jeung Tembang</h2>
+                <ul>
+                    <li><b>Kawih:</b> Lalaguan Sunda nu teu kauger ku aturan pupuh.</li>
+                    <li><b>Kakawihan:</b> Kawih nu sok dihaleuangkeun bari ulin (kaulinan barudak).</li>
+                    <li><b>Tembang:</b> Lalaguan nu kauger ku aturan pupuh.</li>
+                </ul>
+
+                <div class="lirik-box">
+                    <h3>Conto Lirik Kawih</h3>
+                    <p style="font-weight: bold;">"Bubuy Bulan"</p>
+                    <p>
+                        Bubuy bulan, bubuy bulan sangray béntang<br>
+                        Panonpoé, panonpoé disasaté<br>
+                        Unggal bulan, unggal bulan abdi téang<br>
+                        Unggal poé, unggal poé ogé hadé<br><br>
+                        Situ Ciburuy laukna hésé dipancing<br>
+                        Nyérédét hate ningali ngeplak caina...
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2026
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Warta | Salma's Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:italic,wght@0,400;1,700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --lace: #fdf2f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-family: 'Dancing Script', cursive; font-size: 1.8rem; color: var(--dark-pink); }
+        nav a { text-decoration: none; color: var(--text-brown); margin-left: 20px; font-weight: 500; }
+
+        /* MAIN CONTENT */
+        .content-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .materi-box {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            border: 2px dashed var(--ribbon-pink);
+            box-shadow: 12px 12px 0px var(--ribbon-pink);
+        }
+
+        .materi-header { text-align: center; margin-bottom: 50px; }
+        .materi-header h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--dark-pink); margin: 0; }
+
+        /* PHOTO GALLERY SECTION */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .photo-item {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 5px solid var(--lace);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* VIDEO SECTION */
+        .video-wrapper {
+            background: var(--lace);
+            padding: 15px;
+            border-radius: 25px;
+            margin: 40px 0;
+            border: 1px solid var(--ribbon-pink);
+        }
+
+        .iframe-container {
+            position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px;
+        }
+
+        .iframe-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        /* TYPOGRAPHY */
+        .materi-body h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: 2.5rem;
+            margin-top: 40px;
+            border-left: 5px solid var(--ribbon-pink);
+            padding-left: 15px;
+        }
+
+        .materi-body p, .materi-body li {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        .grid-warta {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .warta-item {
+            background: #fffafa;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            border-bottom: 3px solid var(--ribbon-pink);
+        }
+
+        footer { text-align: center; padding: 60px; font-family: 'Dancing Script', cursive; font-size: 1.4rem; color: var(--dark-pink); }
+
+        .btn-back {
+            display: inline-block; margin-top: 40px; padding: 12px 35px; background: var(--ribbon-pink);
+            color: white; text-decoration: none; border-radius: 30px; font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+        }
+
+        @media (max-width: 768px) {
+            .photo-gallery, .grid-warta { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Seratan Salma ୨୧</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="daftar isi.html">Daftar Eusi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="content-container">
+        <div class="materi-box">
+            <div class="materi-header">
+                <span>୨୧ 🌸 ୨୧</span>
+                <h1>Materi Warta</h1>
+                <p>Nepikeun Béja kalayan Nyata tur Merenah</p>
+            </div>
+
+            <div class="photo-gallery">
+                <div class="photo-item">
+                    <img src="WhatsApp Image 2026-04-12 at 23.01.22.jpeg" alt="Dokumentasi Warta 1">
+                </div>
+                <div class="photo-item">
+                    <img src="WhatsApp Image 2026-04-12 at 23.01.22 (1).jpeg" alt="Dokumentasi Warta 2">
+                </div>
+            </div>
+
+            <div class="video-wrapper">
+                <div class="iframe-container">
+                    <iframe 
+                        src="https://www.youtube-nocookie.com/embed/LfjpYWASzTM" 
+                        title="Video Praktek Warta Salma" 
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="text-align: center; font-family: 'Dancing Script'; font-size: 1.2rem; color: var(--dark-pink); margin-top: 10px;">
+                    🎀 Vidéo Prakték Maca Warta ku Salma 🎀
+                </p>
+            </div>
+
+            <div class="materi-body">
+                <h2>A. Wangenan Warta</h2>
+                <p><b>Warta</b> nyaéta laporan kajadian atawa informasi ngeunaan hiji hal anu keur lumangsung, dumasar kana fakta anu sabenerna. Sipatna kudu aktual, faktual, tur objéktif.</p>
+
+                <h2>B. Unsur 5W+1H</h2>
+                <div class="grid-warta">
+                    <div class="warta-item"><b>What</b> (Naon)</div>
+                    <div class="warta-item"><b>Who</b> (Saha)</div>
+                    <div class="warta-item"><b>Where</b> (Di mana)</div>
+                    <div class="warta-item"><b>When</b> (Iraha)</div>
+                    <div class="warta-item"><b>Why</b> (Naha)</div>
+                    <div class="warta-item"><b>How</b> (Kumaha)</div>
+                </div>
+
+                <h2>C. Struktur Warta</h2>
+                <p>Tulisan warta ngagunakeun pola <i>Pirapida Tibalik</i>, hartina bagian anu pangpentingna diteundeun di bagian pangluhurna (Bubuka/Lead).</p>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="daftar-isi.html" class="btn-back">🎀 Balik deui ka Daptar Materi 🎀</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Damelan Salma kalayan asih ୨୧ 2024
+    </footer>
+
+</body>
+</html>
